@@ -16,12 +16,12 @@ These tests are all HTML, ranging from web pages to a single `<script></script>`
 
 1. Create a path to the test
 ```sh
-/tomp/toomanyproxies-frontend$ ./public/tests/XMLHttpRequest.html
+/tomp/toomanyproxies-frontend$ ./public/tests/AccessLocation.html
 ```
 
 2. Pass the path to the standalone test script
 ```sh
-node ./run_tests.mjs --test ./public/tests/XMLHttpRequest.html
+node ./run_tests.mjs --test ./public/tests/AccessLocation.html
 ```
 
 3. Optionally, specify `--dont-wrap` to reduce console output.
